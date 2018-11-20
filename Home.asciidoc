@@ -1,0 +1,8 @@
+Welcome to the Group-3-Projects wiki!
+Members:
+Documentation:Joseph
+Hardware Engineer:Ethan
+Leader:Stephen
+How our project went:
+We made a github repository on our school organisation. We made a project in our repository to track our progress.
+We connected our raspberry pie to a monitor and started writing the code for the project. It took some trial and error to get the code working but after help from our teacher we got it working. 
