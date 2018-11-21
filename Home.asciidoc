@@ -9,3 +9,5 @@ We connected our raspberry pie to a monitor and started writing the code for the
 Link we used: https://app.schoology.com/link?a=832479763&path=https%3A%2F%2Fyoutu.be%2FhmgLxCKZBZg
 Link to doc: https://docs.google.com/document/d/1R5ZfMjEmWyjBQLOWxskavRF8t_eTld3jUTLhCTh4VyE/edit?usp=sharing
 
+
+
